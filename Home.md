@@ -4,7 +4,8 @@
 
 Here will be listed changes and specifics of Bonex Network comparing to Stellar Network
 
-Access point to Bonex Testnet - testnet.bonex.io
+Access point to Bonex Testnet - [testnet.bonex.io](http://testnet.bonex.io/)
+
 Network passphrase "Bonex Network ; October 2018"
 
 Native token is named Bonex or BNX
